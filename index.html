@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5W Group — Where Questions Create Meaning</title>
+  <meta name="description" content="5W Group is a strategic-execution partnership for leaders, organizations, and complex systems — closing the gap between high-level strategy and real-world execution." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body class="grain bg-charcoal-900 font-body antialiased">
+
+  <!-- ============ NAV ============ -->
+  <header class="fixed top-0 inset-x-0 z-50 nav-shell border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between py-5">
+      <a href="#top" class="flex items-center gap-3 group">
+        <svg width="26" height="26" viewBox="0 0 470 444" class="shrink-0">
+          <path fill="#CFFF5E" d="M427.91 91.66 L360.13 184.63 L469.62 220.26 L421.82 367.98 L312.34 332.36 L312.34 443.59 L157.66 443.59 L157.66 332.36 L48.18 367.98 L0.38 220.26 L109.87 184.63 L42.09 91.66 L167.22 0.41 L235 93.39 L302.78 0.41 Z" />
+        </svg>
+        <span class="font-display font-semibold tracking-tight text-lg text-bone">5W<span class="text-lime-500">.</span><span class="hidden sm:inline text-bone/60 font-normal ms-1">GROUP</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-9">
+        <a href="#about" class="text-sm uppercase tracking-wide text-bone/65 hover:text-lime-500 transition-colors" data-i18n="nav.about">About</a>
+        <a href="#expertise" class="text-sm uppercase tracking-wide text-bone/65 hover:text-lime-500 transition-colors" data-i18n="nav.expertise">Expertise</a>
+        <a href="#founders" class="text-sm uppercase tracking-wide text-bone/65 hover:text-lime-500 transition-colors" data-i18n="nav.founders">Founders</a>
+        <a href="#contact" class="text-sm uppercase tracking-wide text-bone/65 hover:text-lime-500 transition-colors" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button data-lang-toggle class="w-10 h-10 rounded-full border border-bone/20 text-xs font-semibold text-bone/80 hover:border-lime-500 hover:text-lime-500 transition-colors" aria-label="Toggle language">
+          <span data-lang-label>עב</span>
+        </button>
+        <a href="#contact" class="hidden sm:inline-flex btn-primary bg-lime-500 text-charcoal-950 rounded-full px-5 py-2.5 text-sm font-semibold" data-i18n="nav.cta">Get in touch</a>
+        <button id="menuOpen" class="md:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5" aria-label="Open menu">
+          <span class="block w-6 h-px bg-bone"></span>
+          <span class="block w-6 h-px bg-bone"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div id="mobileMenu" class="mobile-menu fixed inset-0 z-[60] bg-charcoal-950 flex flex-col">
+    <div class="flex justify-between items-center px-6 py-5">
+      <span class="font-display font-semibold text-lg">5W<span class="text-lime-500">.</span></span>
+      <button id="menuClose" class="w-10 h-10 flex items-center justify-center text-2xl" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="flex-1 flex flex-col items-center justify-center gap-8 font-display text-3xl">
+      <a href="#about" class="mobile-link" data-i18n="nav.about">About</a>
+      <a href="#expertise" class="mobile-link" data-i18n="nav.expertise">Expertise</a>
+      <a href="#founders" class="mobile-link" data-i18n="nav.founders">Founders</a>
+      <a href="#contact" class="mobile-link" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="relative min-h-screen flex items-center overflow-hidden pt-28 pb-32 lg:pb-20">
+      <div class="absolute -top-40 -end-40 w-[36rem] h-[36rem] bg-royal-500/20 rounded-full blur-[120px] pointer-events-none"></div>
+      <div class="absolute -bottom-40 -start-40 w-[36rem] h-[36rem] bg-lime-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+      <!-- Mobile/tablet: the mark sits low-opacity behind the copy instead of stacking below it -->
+      <div class="asterisk-backdrop lg:hidden absolute -top-16 -end-28 w-[28rem] h-[28rem] z-0" aria-hidden="true">
+        <svg viewBox="0 0 470 444" class="w-full h-full">
+          <path fill="#CFFF5E" d="M427.91 91.66 L360.13 184.63 L469.62 220.26 L421.82 367.98 L312.34 332.36 L312.34 443.59 L157.66 443.59 L157.66 332.36 L48.18 367.98 L0.38 220.26 L109.87 184.63 L42.09 91.66 L167.22 0.41 L235 93.39 L302.78 0.41 Z" />
+        </svg>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-16 items-center relative z-10">
+        <div>
+          <p class="reveal text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="hero.eyebrow">Strategic Execution Partnership</p>
+          <div class="mask-reveal mb-5" data-mask-reveal>
+            <h1 class="ltr-only font-display text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.03] tracking-tight text-bone">
+              Where Questions Create Meaning
+            </h1>
+          </div>
+          <p class="reveal font-display text-xl text-bone/80 mb-8" style="--reveal-delay:180ms" data-i18n="hero.subtitle">
+            The place where human values meet intelligent strategy.
+          </p>
+          <p class="reveal text-lg text-bone/65 max-w-xl leading-relaxed mb-10" style="--reveal-delay:220ms" data-i18n="hero.statement">
+            5W is a strategic-execution partnership that supports senior leaders, owners, public institutions, philanthropic organizations, and leading companies.
+          </p>
+          <div class="reveal flex flex-wrap items-center gap-4" style="--reveal-delay:320ms">
+            <a href="#contact" class="btn-primary bg-lime-500 text-charcoal-950 rounded-full px-7 py-3.5 text-sm font-semibold" data-i18n="hero.cta.primary">Start a Conversation</a>
+            <a href="#about" class="btn-ghost border border-bone/25 rounded-full px-7 py-3.5 text-sm font-semibold text-bone" data-i18n="hero.cta.secondary">Our Approach</a>
+          </div>
+          <p class="reveal ltr-only lg:hidden mt-10 text-xs uppercase tracking-[0.3em] text-bone/40 font-semibold" style="--reveal-delay:380ms">
+            Why <span class="text-lime-500">•</span> What <span class="text-lime-500">•</span> Where <span class="text-lime-500">•</span> When <span class="text-lime-500">•</span> Will
+          </p>
+        </div>
+
+        <div class="hidden lg:flex relative flex-col items-end gap-8">
+          <div id="asteriskViz" class="asterisk-wrap relative w-[22rem] h-[22rem]">
+            <svg viewBox="0 0 470 444" class="w-full h-full">
+              <path fill="#CFFF5E" d="M427.91 91.66 L360.13 184.63 L469.62 220.26 L421.82 367.98 L312.34 332.36 L312.34 443.59 L157.66 443.59 L157.66 332.36 L48.18 367.98 L0.38 220.26 L109.87 184.63 L42.09 91.66 L167.22 0.41 L235 93.39 L302.78 0.41 Z" />
+            </svg>
+          </div>
+          <p class="reveal ltr-only text-sm uppercase tracking-[0.35em] text-bone/50 font-semibold text-end" style="--reveal-delay:380ms">
+            Why <span class="text-lime-500">•</span> What <span class="text-lime-500">•</span> Where <span class="text-lime-500">•</span> When <span class="text-lime-500">•</span> Will
+          </p>
+        </div>
+      </div>
+
+      <div class="absolute bottom-8 start-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-bone/40">
+        <span class="text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+        <span class="w-px h-10 bg-gradient-to-b from-bone/40 to-transparent"></span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / VISION ============ -->
+    <section id="about" class="relative py-32 md:py-48">
+      <div class="hairline mb-16 md:mb-24"></div>
+      <div class="max-w-7xl mx-auto px-6 md:px-10 grid lg:grid-cols-12 gap-16">
+        <div class="lg:col-span-5 reveal">
+          <p class="text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="about.eyebrow">The 5W Concept</p>
+          <div class="mask-reveal mb-8" data-mask-reveal>
+            <h2 class="font-display text-4xl md:text-5xl font-semibold leading-tight text-bone text-start" data-i18n="about.heading">Five Questions. One Discipline.</h2>
+          </div>
+          <p class="text-bone text-xl leading-relaxed mb-6 text-start font-display" data-i18n="about.lede">
+            5W is a strategic-execution partnership operating as a boutique advisory firm alongside controlling owners and senior leadership.
+          </p>
+          <p class="text-bone/65 text-lg leading-relaxed mb-6 text-start" data-i18n="about.intro">
+            In a world shaped by uncertainty, information overload, technological disruption, human complexity, and systemic pressure, true advantage comes from the ability to connect them.
+          </p>
+          <p class="text-bone/50 leading-relaxed border-s-2 border-lime-500/50 ps-5 text-start" data-i18n="about.concept">
+            The asterisk is the tension between elegance and absolute seriousness, and subtle chutzpah and innovation — delivering precision beyond what meets the eye.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          <div class="qmatrix-card reveal relative overflow-hidden p-7 rounded-2xl border border-zinc-800/40 bg-charcoal-800/40" style="--reveal-delay:80ms">
+            <span class="qmatrix-numeral absolute -top-3 -end-1 text-7xl md:text-8xl font-display font-bold text-lime-500/[0.08] leading-none pointer-events-none select-none">01</span>
+            <div class="relative">
+              <h3 class="font-display text-2xl font-semibold mt-3 mb-2" data-i18n="about.q1.title">Why</h3>
+              <p class="text-bone/55 text-sm" data-i18n="about.q1.desc">Purpose and legitimacy</p>
+            </div>
+          </div>
+          <div class="qmatrix-card reveal relative overflow-hidden p-7 rounded-2xl border border-zinc-800/40 bg-charcoal-800/40" style="--reveal-delay:140ms">
+            <span class="qmatrix-numeral absolute -top-3 -end-1 text-7xl md:text-8xl font-display font-bold text-lime-500/[0.08] leading-none pointer-events-none select-none">02</span>
+            <div class="relative">
+              <h3 class="font-display text-2xl font-semibold mt-3 mb-2" data-i18n="about.q2.title">What</h3>
+              <p class="text-bone/55 text-sm" data-i18n="about.q2.desc">Substance and definition</p>
+            </div>
+          </div>
+          <div class="qmatrix-card reveal relative overflow-hidden p-7 rounded-2xl border border-zinc-800/40 bg-charcoal-800/40" style="--reveal-delay:200ms">
+            <span class="qmatrix-numeral absolute -top-3 -end-1 text-7xl md:text-8xl font-display font-bold text-lime-500/[0.08] leading-none pointer-events-none select-none">03</span>
+            <div class="relative">
+              <h3 class="font-display text-2xl font-semibold mt-3 mb-2" data-i18n="about.q3.title">Where</h3>
+              <p class="text-bone/55 text-sm" data-i18n="about.q3.desc">Context and terrain</p>
+            </div>
+          </div>
+          <div class="qmatrix-card reveal relative overflow-hidden p-7 rounded-2xl border border-zinc-800/40 bg-charcoal-800/40" style="--reveal-delay:260ms">
+            <span class="qmatrix-numeral absolute -top-3 -end-1 text-7xl md:text-8xl font-display font-bold text-lime-500/[0.08] leading-none pointer-events-none select-none">04</span>
+            <div class="relative">
+              <h3 class="font-display text-2xl font-semibold mt-3 mb-2" data-i18n="about.q4.title">When</h3>
+              <p class="text-bone/55 text-sm" data-i18n="about.q4.desc">Timing and sequence</p>
+            </div>
+          </div>
+          <div class="qmatrix-card qmatrix-card--anchor reveal relative overflow-hidden p-8 md:p-9 rounded-2xl border-2 border-lime-500/40 bg-charcoal-800/40 sm:col-span-2" style="--reveal-delay:320ms">
+            <span class="qmatrix-numeral absolute -top-6 -end-2 text-8xl md:text-9xl font-display font-bold text-lime-500/[0.12] leading-none pointer-events-none select-none">05</span>
+            <div class="relative">
+              <p class="text-lime-500 text-xs md:text-sm uppercase tracking-[0.25em] font-semibold mb-2" data-i18n="about.q5.tag">The Decisive Question</p>
+              <h3 class="font-display text-3xl font-semibold mt-1 mb-2" data-i18n="about.q5.title">Will</h3>
+              <p class="text-bone/55 text-sm" data-i18n="about.q5.desc">The resolve to execute</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Embedded partner / Agile Task Force -->
+      <div class="max-w-7xl mx-auto px-6 md:px-10 mt-20">
+        <div class="reveal rounded-3xl border border-lime-500/20 bg-gradient-to-br from-charcoal-800/60 to-royal-500/10 p-9 md:p-12 grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-8">
+            <h3 class="font-display text-2xl md:text-3xl font-semibold text-bone mb-4 text-start" data-i18n="embedded.heading">Leadership Guidance. From Within the System.</h3>
+            <p class="text-bone/60 leading-relaxed text-start" data-i18n="embedded.body">
+              We do not provide point-in-time advisory. 5W operates as a partner from within the organization, accompanying leadership through processes of navigation and prioritization.
+            </p>
+          </div>
+          <div class="md:col-span-4 flex md:justify-end">
+            <span class="inline-block rounded-full border border-lime-500/40 text-lime-500 text-xs uppercase tracking-widest font-semibold px-5 py-3 text-center" data-i18n="embedded.tag">
+              Agile Task Force · Absolute Discretion
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- How We Work -->
+      <div class="max-w-7xl mx-auto px-6 md:px-10 mt-20">
+        <div class="reveal max-w-3xl mb-10">
+          <p class="text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="how.eyebrow">How We Work</p>
+          <p class="text-bone/60 text-lg leading-relaxed text-start" data-i18n="how.intro">
+            5W operates through a flexible, tailored model — combining the partnership's core leadership with a senior expert circle in strategy, leadership, ethics, technology, design, content, and implementation.
+          </p>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-5 mb-16">
+          <div class="reveal p-7 rounded-2xl border border-zinc-800/40" style="--reveal-delay:80ms">
+            <span class="card-index text-lime-500 font-display text-sm">01</span>
+            <p class="font-display text-lg text-bone mt-3 text-start" data-i18n="how.q1">Where does the organization need to go?</p>
+          </div>
+          <div class="reveal p-7 rounded-2xl border border-zinc-800/40" style="--reveal-delay:140ms">
+            <span class="card-index text-lime-500 font-display text-sm">02</span>
+            <p class="font-display text-lg text-bone mt-3 text-start" data-i18n="how.q2">What must it build to get there?</p>
+          </div>
+          <div class="reveal p-7 rounded-2xl border border-zinc-800/40" style="--reveal-delay:200ms">
+            <span class="card-index text-lime-500 font-display text-sm">03</span>
+            <p class="font-display text-lg text-bone mt-3 text-start" data-i18n="how.q3">How can this direction become real action?</p>
+          </div>
+        </div>
+
+        <blockquote class="reveal text-center max-w-2xl mx-auto">
+          <p class="font-display italic text-2xl md:text-3xl text-bone leading-snug mb-4" data-i18n="how.quote">
+            "Leadership is the capacity to translate vision into reality."
+          </p>
+          <cite class="not-italic text-bone/40 text-sm uppercase tracking-widest ltr-only" data-i18n="how.quote.author">Warren Bennis</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CORE EXPERTISE ============ -->
+    <section id="expertise" class="relative py-32 md:py-48 bg-charcoal-950/40">
+      <div class="hairline mb-16 md:mb-24"></div>
+      <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="reveal max-w-2xl mb-16 md:mb-24">
+          <p class="text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="expertise.eyebrow">Core Expertise</p>
+          <div class="mask-reveal" data-mask-reveal>
+            <h2 class="font-display text-4xl md:text-5xl font-semibold leading-tight text-bone text-start" data-i18n="expertise.heading">What We Do</h2>
+          </div>
+        </div>
+
+        <div class="border-t border-zinc-800/40">
+          <div class="expertise-row reveal group grid md:grid-cols-12 gap-4 md:gap-10 items-start py-10 md:py-14 border-b border-zinc-800/40" style="--reveal-delay:40ms">
+            <span class="expertise-row-index md:col-span-3 font-display text-6xl md:text-8xl font-semibold leading-none text-bone/10">01</span>
+            <div class="md:col-span-9">
+              <h3 class="expertise-row-title font-display text-2xl md:text-3xl font-semibold text-bone mb-3 text-start" data-i18n="expertise.card1.title">Strategy and Organizational Transformation</h3>
+              <p class="text-bone/55 leading-relaxed max-w-2xl text-start" data-i18n="expertise.card1.desc">Reframing direction for organizations operating at the edge of complexity.</p>
+            </div>
+          </div>
+          <div class="expertise-row reveal group grid md:grid-cols-12 gap-4 md:gap-10 items-start py-10 md:py-14 border-b border-zinc-800/40" style="--reveal-delay:80ms">
+            <span class="expertise-row-index md:col-span-3 font-display text-6xl md:text-8xl font-semibold leading-none text-bone/10">02</span>
+            <div class="md:col-span-9">
+              <h3 class="expertise-row-title font-display text-2xl md:text-3xl font-semibold text-bone mb-3 text-start" data-i18n="expertise.card2.title">Leadership, Ethics, and Organizational Identity</h3>
+              <p class="text-bone/55 leading-relaxed max-w-2xl text-start" data-i18n="expertise.card2.desc">Shaping purpose, language, and values at the highest levels of command.</p>
+            </div>
+          </div>
+          <div class="expertise-row reveal group grid md:grid-cols-12 gap-4 md:gap-10 items-start py-10 md:py-14 border-b border-zinc-800/40" style="--reveal-delay:120ms">
+            <span class="expertise-row-index md:col-span-3 font-display text-6xl md:text-8xl font-semibold leading-none text-bone/10">03</span>
+            <div class="md:col-span-9">
+              <h3 class="expertise-row-title font-display text-2xl md:text-3xl font-semibold text-bone mb-3 text-start" data-i18n="expertise.card3.title">Innovation, AI, and Digital Transformation</h3>
+              <p class="text-bone/55 leading-relaxed max-w-2xl text-start" data-i18n="expertise.card3.desc">Translating emerging technology into real operational advantage.</p>
+            </div>
+          </div>
+          <div class="expertise-row reveal group grid md:grid-cols-12 gap-4 md:gap-10 items-start py-10 md:py-14 border-b border-zinc-800/40" style="--reveal-delay:160ms">
+            <span class="expertise-row-index md:col-span-3 font-display text-6xl md:text-8xl font-semibold leading-none text-bone/10">04</span>
+            <div class="md:col-span-9">
+              <h3 class="expertise-row-title font-display text-2xl md:text-3xl font-semibold text-bone mb-3 text-start" data-i18n="expertise.card4.title">Implementation, Learning, and Deep Change Processes</h3>
+              <p class="text-bone/55 leading-relaxed max-w-2xl text-start" data-i18n="expertise.card4.desc">Embedding change so it survives contact with the organization.</p>
+            </div>
+          </div>
+          <div class="expertise-row reveal group grid md:grid-cols-12 gap-4 md:gap-10 items-start py-10 md:py-14 border-b border-zinc-800/40" style="--reveal-delay:200ms">
+            <span class="expertise-row-index md:col-span-3 font-display text-6xl md:text-8xl font-semibold leading-none text-bone/10">05</span>
+            <div class="md:col-span-9">
+              <h3 class="expertise-row-title font-display text-2xl md:text-3xl font-semibold text-bone mb-3 text-start" data-i18n="expertise.card5.title">Execution Studio and Strategic Deliverables</h3>
+              <p class="text-bone/55 leading-relaxed max-w-2xl text-start" data-i18n="expertise.card5.desc">Where strategy becomes artifact — briefs, systems, and tools built to be used.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOUNDERS ============ -->
+    <section id="founders" class="relative py-32 md:py-48">
+      <div class="hairline mb-16 md:mb-24"></div>
+      <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="reveal max-w-2xl mb-16">
+          <p class="text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="founders.eyebrow">Leadership &amp; Vision</p>
+          <div class="mask-reveal" data-mask-reveal>
+            <h2 class="font-display text-4xl md:text-5xl font-semibold leading-tight text-bone text-start" data-i18n="founders.heading">Founding Partners</h2>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-6 items-stretch">
+          <div class="founder-card founder-card--a founder-frame reveal h-full flex flex-col p-9 md:p-11 rounded-3xl border border-zinc-800/40 bg-charcoal-800/20">
+            <span class="founder-numeral text-[7rem] md:text-[9rem]" aria-hidden="true">01</span>
+            <div class="relative">
+              <h3 class="font-display text-3xl md:text-4xl font-semibold text-bone mb-2" data-i18n="founders.muki.name">Muki Oppenheimer</h3>
+              <p class="text-lime-500 text-xs uppercase tracking-widest font-semibold mb-6" data-i18n="founders.muki.role">Founding Partner</p>
+              <span class="block w-12 h-px bg-lime-500/40 mb-6"></span>
+            </div>
+            <p class="relative text-bone/60 leading-relaxed flex-1" data-i18n="founders.muki.bio">
+              An expert with three decades of experience shaping leadership doctrine, organizational culture, and ethics across defense and public-sector systems. Specializes in building value-based frameworks for decision-making under uncertainty.
+            </p>
+          </div>
+
+          <div class="founder-card founder-card--b founder-frame reveal h-full flex flex-col p-9 md:p-11 rounded-3xl border border-zinc-800/40 bg-charcoal-800/20" style="--reveal-delay:120ms">
+            <span class="founder-numeral text-[7rem] md:text-[9rem]" aria-hidden="true">02</span>
+            <div class="relative">
+              <h3 class="font-display text-3xl md:text-4xl font-semibold text-bone mb-2" data-i18n="founders.chen.name">Chen Ishmereni</h3>
+              <p class="text-lime-500 text-xs uppercase tracking-widest font-semibold mb-6" data-i18n="founders.chen.role">Founding Partner</p>
+              <span class="block w-12 h-px bg-royal-600 mb-6"></span>
+            </div>
+            <p class="relative text-bone/60 leading-relaxed flex-1" data-i18n="founders.chen.bio">
+              An architect for complex challenges, strategy, and AI. Chen integrates Design Thinking methodologies with technological innovation to translate vision into supporting infrastructures and actionable initiatives.
+            </p>
+          </div>
+        </div>
+
+        <p class="reveal text-bone/45 text-center max-w-2xl mx-auto mt-12 leading-relaxed" data-i18n="founders.together">
+          Together, they form a rare partnership: one equally at home at the value and leadership level, the strategic and systemic level, and the practical execution level.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ STRATEGIC SYNERGY ============ -->
+    <section class="relative py-24 md:py-32 bg-charcoal-950/40 overflow-hidden">
+      <div class="hairline mb-14"></div>
+      <div class="max-w-4xl mx-auto px-6 md:px-10 mb-14 reveal text-center">
+        <p class="text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-4" data-i18n="synergy.eyebrow">Strategic Synergy</p>
+        <div class="mask-reveal mb-6" data-mask-reveal>
+          <h2 class="font-display text-2xl md:text-4xl font-semibold text-bone leading-tight" data-i18n="synergy.heading">Our Impact Is Built With Israel's Leading Organizations</h2>
+        </div>
+        <p class="text-bone/55 leading-relaxed" data-i18n="synergy.intro">
+          5W operates at the intersection between the business sector and national systems, building bridges that let private organizations plug into large-scale initiatives.
+        </p>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 md:px-10">
+        <div id="synergyClients" class="reveal grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="relative py-32 md:py-48">
+      <div class="hairline mb-16 md:mb-24"></div>
+      <div class="max-w-4xl mx-auto px-6 md:px-10">
+        <div class="reveal mb-14 text-center">
+          <p class="text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="contact.eyebrow">The Studio Intake</p>
+          <div class="mask-reveal mb-5" data-mask-reveal>
+            <h2 class="font-display text-3xl md:text-5xl font-semibold leading-tight text-bone" data-i18n="contact.heading">Welcome. You're either curious, connected, or both.</h2>
+          </div>
+          <p class="text-bone/55 text-lg" data-i18n="contact.sub">Tell us where you're headed — we'll tell you if we can help get you there.</p>
+        </div>
+
+        <form id="intakeForm" class="reveal grid sm:grid-cols-2 gap-x-8 gap-y-10" style="--reveal-delay:100ms" novalidate>
+          <div class="field sm:col-span-1">
+            <input id="fullName" name="fullName" type="text" placeholder=" " required class="w-full py-3 text-bone" />
+            <label for="fullName" data-i18n="contact.field.name">Full Name</label>
+          </div>
+          <div class="field sm:col-span-1">
+            <input id="email" name="email" type="email" placeholder=" " required class="w-full py-3 text-bone" />
+            <label for="email" data-i18n="contact.field.email">Email</label>
+          </div>
+          <div class="field sm:col-span-1">
+            <input id="phone" name="phone" type="tel" placeholder=" " class="w-full py-3 text-bone" />
+            <label for="phone" data-i18n="contact.field.phone">Phone</label>
+          </div>
+          <div class="field sm:col-span-1">
+            <input id="company" name="company" type="text" placeholder=" " class="w-full py-3 text-bone" />
+            <label for="company" data-i18n="contact.field.company">Company</label>
+          </div>
+
+          <label class="sm:col-span-2 flex items-center gap-3 cursor-pointer select-none">
+            <span class="relative inline-flex shrink-0">
+              <input type="checkbox" required class="checkbox-input peer sr-only" />
+              <span class="checkbox-box w-5 h-5 rounded border border-bone/30 flex items-center justify-center">
+                <svg class="checkbox-tick w-3 h-3" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-6" stroke="#0A0C10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+            <span class="text-sm text-bone/60" data-i18n="contact.privacy">I have read and agree to the privacy policy</span>
+          </label>
+
+          <div class="sm:col-span-2 flex items-center justify-between flex-wrap gap-6 mt-4">
+            <button type="submit" class="btn-primary bg-lime-500 text-charcoal-950 rounded-full px-8 py-3.5 text-sm font-semibold" data-i18n="contact.submit">Send Message</button>
+            <div id="formSuccess" class="hidden items-center gap-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-lime-500 animate-pulse-glow"></span>
+              <span class="text-sm text-bone/70"><span class="text-bone font-semibold" data-i18n="contact.success.title">Message received.</span> <span data-i18n="contact.success.desc">We'll be in touch shortly.</span></span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="relative border-t border-zinc-800/40 py-12">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+      <p class="ltr-only text-center text-xs uppercase tracking-[0.35em] text-bone/35 font-semibold mb-8">
+        Why <span class="text-lime-500/70">•</span> What <span class="text-lime-500/70">•</span> Where <span class="text-lime-500/70">•</span> When <span class="text-lime-500/70">•</span> Will
+      </p>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span class="font-display font-semibold text-lg">5W<span class="text-lime-500">.</span></span>
+          <span class="ltr-only text-bone/40 text-sm">Where Questions Create Meaning</span>
+        </div>
+        <p class="text-bone/35 text-sm" data-i18n="footer.rights">© 2026 5W Group. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
