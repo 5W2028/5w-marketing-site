@@ -14,26 +14,39 @@ body {
 }
 
 /* Official brand book typography: body copy runs on Frank Ruhl Libre for
-   English and Heebo for Hebrew. Headlines and "core insight" statements
-   stay on the serif in both languages for authoritative, editorial weight. */
+   English. Headlines and "core insight" statements stay on the serif in
+   English for authoritative, editorial weight. */
 html[lang='he'] body {
-  font-family: Heebo, 'Frank Ruhl Libre', sans-serif;
+  font-family: Heebo, sans-serif;
 }
 .font-display {
   font-family: 'Frank Ruhl Libre', Heebo, serif !important;
+}
+
+/* Hebrew is Heebo-only, everywhere, no serif fallback: headings, body,
+   buttons, nav, and footer all inherit this even where .font-display
+   or other English-oriented rules would otherwise apply a serif. */
+html[lang='he'] .font-display,
+html[lang='he'] h1,
+html[lang='he'] h2,
+html[lang='he'] h3,
+html[lang='he'] h4,
+html[lang='he'] h5,
+html[lang='he'] h6 {
+  font-family: Heebo, sans-serif !important;
 }
 
 /* Tactical contrast layer: technical labels, eyebrows, nav, tags, and
    numeric indices always run on Heebo (sharp geometric sans) regardless
    of language, to read as UI chrome distinct from editorial copy. */
 .uppercase[class*='tracking-'] {
-  font-family: Heebo, 'Frank Ruhl Libre', sans-serif;
+  font-family: Heebo, sans-serif;
 }
 .card-index,
 .qmatrix-numeral,
 .founder-numeral,
 .expertise-row-index {
-  font-family: Heebo, 'Frank Ruhl Libre', sans-serif !important;
+  font-family: Heebo, sans-serif !important;
 }
 
 [dir='rtl'] .ltr-only {
@@ -186,7 +199,7 @@ html[lang='he'] body {
   user-select: none;
 }
 html[lang='he'] .founder-numeral {
-  font-family: Heebo, 'Frank Ruhl Libre', sans-serif;
+  font-family: Heebo, sans-serif !important;
 }
 .founder-card--a .founder-numeral {
   top: -0.15em;
