@@ -16,7 +16,7 @@
         <svg width="26" height="26" viewBox="0 0 470 444" class="shrink-0">
           <path fill="#CFFF5E" d="M427.91 91.66 L360.13 184.63 L469.62 220.26 L421.82 367.98 L312.34 332.36 L312.34 443.59 L157.66 443.59 L157.66 332.36 L48.18 367.98 L0.38 220.26 L109.87 184.63 L42.09 91.66 L167.22 0.41 L235 93.39 L302.78 0.41 Z" />
         </svg>
-        <span class="font-display font-semibold tracking-tight text-lg text-bone">5W<span class="text-lime-500">.</span><span class="hidden sm:inline text-bone/60 font-normal ms-1">GROUP</span></span>
+        <span class="font-display font-semibold tracking-tight text-lg text-bone" dir="ltr">5W<span class="text-lime-500">.</span><span class="hidden sm:inline text-bone/60 font-normal ms-1">GROUP</span></span>
       </a>
 
       <nav class="hidden md:flex items-center gap-9">
@@ -42,7 +42,7 @@
   <!-- ============ MOBILE MENU ============ -->
   <div id="mobileMenu" class="mobile-menu fixed inset-0 z-[60] bg-charcoal-950 flex flex-col">
     <div class="flex justify-between items-center px-6 py-5">
-      <span class="font-display font-semibold text-lg">5W<span class="text-lime-500">.</span></span>
+      <span class="font-display font-semibold text-lg" dir="ltr">5W<span class="text-lime-500">.</span></span>
       <button id="menuClose" class="w-10 h-10 flex items-center justify-center text-2xl" aria-label="Close menu">&times;</button>
     </div>
     <nav class="flex-1 flex flex-col items-center justify-center gap-8 font-display text-3xl">
@@ -70,7 +70,7 @@
         <div>
           <p class="reveal text-xs md:text-sm uppercase tracking-[0.25em] text-lime-500 font-semibold mb-6" data-i18n="hero.eyebrow">Strategic Execution Partnership</p>
           <div class="mask-reveal mb-5" data-mask-reveal>
-            <h1 class="ltr-only font-display text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.03] tracking-tight text-bone">
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.03] tracking-tight text-bone" data-i18n="hero.headline">
               Where Questions Create Meaning
             </h1>
           </div>
@@ -84,8 +84,8 @@
             <a href="#contact" class="btn-primary bg-lime-500 text-charcoal-950 rounded-full px-7 py-3.5 text-sm font-semibold" data-i18n="hero.cta.primary">Start a Conversation</a>
             <a href="#about" class="btn-ghost border border-bone/25 rounded-full px-7 py-3.5 text-sm font-semibold text-bone" data-i18n="hero.cta.secondary">Our Approach</a>
           </div>
-          <p class="reveal ltr-only lg:hidden mt-10 text-xs uppercase tracking-[0.3em] text-bone/40 font-semibold" style="--reveal-delay:380ms">
-            Why <span class="text-lime-500">•</span> What <span class="text-lime-500">•</span> Where <span class="text-lime-500">•</span> When <span class="text-lime-500">•</span> Will
+          <p class="reveal lg:hidden mt-10 text-xs uppercase tracking-[0.3em] text-bone/40 font-semibold" style="--reveal-delay:380ms">
+            <span data-i18n="about.q1.title">Why</span> <span class="text-lime-500">•</span> <span data-i18n="about.q2.title">What</span> <span class="text-lime-500">•</span> <span data-i18n="about.q3.title">Where</span> <span class="text-lime-500">•</span> <span data-i18n="about.q4.title">When</span> <span class="text-lime-500">•</span> <span data-i18n="about.q5.title">Will</span>
           </p>
         </div>
 
@@ -95,14 +95,14 @@
               <path fill="#CFFF5E" d="M427.91 91.66 L360.13 184.63 L469.62 220.26 L421.82 367.98 L312.34 332.36 L312.34 443.59 L157.66 443.59 L157.66 332.36 L48.18 367.98 L0.38 220.26 L109.87 184.63 L42.09 91.66 L167.22 0.41 L235 93.39 L302.78 0.41 Z" />
             </svg>
           </div>
-          <p class="reveal ltr-only text-sm uppercase tracking-[0.35em] text-bone/50 font-semibold text-end" style="--reveal-delay:380ms">
-            Why <span class="text-lime-500">•</span> What <span class="text-lime-500">•</span> Where <span class="text-lime-500">•</span> When <span class="text-lime-500">•</span> Will
+          <p class="reveal text-sm uppercase tracking-[0.35em] text-bone/50 font-semibold text-end" style="--reveal-delay:380ms">
+            <span data-i18n="about.q1.title">Why</span> <span class="text-lime-500">•</span> <span data-i18n="about.q2.title">What</span> <span class="text-lime-500">•</span> <span data-i18n="about.q3.title">Where</span> <span class="text-lime-500">•</span> <span data-i18n="about.q4.title">When</span> <span class="text-lime-500">•</span> <span data-i18n="about.q5.title">Will</span>
           </p>
         </div>
       </div>
 
-      <div class="absolute bottom-8 start-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-bone/40">
-        <span class="text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+      <div class="scroll-indicator absolute bottom-8 left-1/2 flex flex-col items-center gap-2 text-bone/40">
+        <span class="text-[10px] uppercase tracking-[0.3em]" data-i18n="hero.scroll">Scroll</span>
         <span class="w-px h-10 bg-gradient-to-b from-bone/40 to-transparent"></span>
       </div>
     </section>
@@ -383,13 +383,13 @@
   <!-- ============ FOOTER ============ -->
   <footer class="relative border-t border-zinc-800/40 py-12">
     <div class="max-w-7xl mx-auto px-6 md:px-10">
-      <p class="ltr-only text-center text-xs uppercase tracking-[0.35em] text-bone/35 font-semibold mb-8">
-        Why <span class="text-lime-500/70">•</span> What <span class="text-lime-500/70">•</span> Where <span class="text-lime-500/70">•</span> When <span class="text-lime-500/70">•</span> Will
+      <p class="text-center text-xs uppercase tracking-[0.35em] text-bone/35 font-semibold mb-8">
+        <span data-i18n="about.q1.title">Why</span> <span class="text-lime-500/70">•</span> <span data-i18n="about.q2.title">What</span> <span class="text-lime-500/70">•</span> <span data-i18n="about.q3.title">Where</span> <span class="text-lime-500/70">•</span> <span data-i18n="about.q4.title">When</span> <span class="text-lime-500/70">•</span> <span data-i18n="about.q5.title">Will</span>
       </p>
       <div class="flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="flex items-center gap-3">
-          <span class="font-display font-semibold text-lg">5W<span class="text-lime-500">.</span></span>
-          <span class="ltr-only text-bone/40 text-sm">Where Questions Create Meaning</span>
+          <span class="font-display font-semibold text-lg" dir="ltr">5W<span class="text-lime-500">.</span></span>
+          <span class="text-bone/40 text-sm" data-i18n="hero.headline">Where Questions Create Meaning</span>
         </div>
         <p class="text-bone/35 text-sm" data-i18n="footer.rights">© 2026 5W Group. All rights reserved.</p>
       </div>
